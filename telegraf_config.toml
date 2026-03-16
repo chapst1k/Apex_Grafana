@@ -1,0 +1,27 @@
+###############################################################################
+# INPUT PLUGINS
+###############################################################################
+
+[[inputs.neptune_apex]]
+  servers = [
+    "http://apex.lan:1982",
+    "http://a3apexjr.lan"
+  ]
+
+###############################################################################
+# PROCESSOR PLUGINS
+###############################################################################
+
+[[processors.enum]]
+  namepass = ["neptune_apex"]
+
+  [[processors.enum.mapping]]
+    field = "state"
+    dest = "state_code"
+    default = 0
+
+    [processors.enum.mapping.value_mappings]
+      AON = 1
+      ON  = 2
+      AOF = 3
+      OFF = 4
