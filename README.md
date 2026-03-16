@@ -170,3 +170,6 @@ automated alerts
 Prometheus exporter
 
 multi-tank dashboards
+
+
+Thanks to @chvvkumar for the telegraf config file.. 
