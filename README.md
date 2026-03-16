@@ -83,6 +83,8 @@ Telegraf Configuration
 
 The system uses the Telegraf Neptune Apex input plugin.
 
+----------------------------------------------------------
+
 Example configuration:
 
 [[inputs.neptune_apex]]
@@ -97,6 +99,7 @@ Output to InfluxDB:
   bucket = "fragtank"
 
 Once Telegraf starts, data will begin flowing into the bucket.
+----------------------------------------------------------------------
 
 Grafana Dashboard
 
